@@ -1,0 +1,1277 @@
+{
+  "scale": {
+    "1": "Kesinlikle Katılmıyorum",
+    "2": "Katılmıyorum",
+    "3": "Kararsızım",
+    "4": "Katılıyorum",
+    "5": "Kesinlikle Katılıyorum"
+  },
+  "sampleSize": 20,
+  "totalDimensions": 15,
+  "totalItems": 74,
+  "overallAverage": 3.11,
+  "dimensions": [
+    {
+      "id": 1,
+      "title": "Tarımsal İş Yükü ve Görev Dağılımı",
+      "fullTitle": "1. Tarımsal İş Yükü ve Görev Dağılımı",
+      "average": 2.83,
+      "level": "Kararsızım",
+      "items": [
+        {
+          "id": "1.1",
+          "statement": "Tarladaki ekim, dikim ve çapa gibi fiziksel işlerin büyük kısmını kadınlar yürütmektedir.",
+          "n": 20,
+          "mean": 2.1,
+          "distribution": {
+            "1": 2,
+            "2": 16,
+            "3": 0,
+            "4": 2,
+            "5": 0
+          }
+        },
+        {
+          "id": "1.2",
+          "statement": "Hasat ve ürün toplama zamanlarında kadın üreticilerin çalışma süresi günde 12 saati aşmaktadır.",
+          "n": 20,
+          "mean": 2.05,
+          "distribution": {
+            "1": 3,
+            "2": 15,
+            "3": 0,
+            "4": 2,
+            "5": 0
+          }
+        },
+        {
+          "id": "1.3",
+          "statement": "Kadınlar tarla işlerinin yanında ev işi ve yemek hazırlığını aksatmadan yürütmektedir.",
+          "n": 20,
+          "mean": 3.35,
+          "distribution": {
+            "1": 0,
+            "2": 7,
+            "3": 1,
+            "4": 10,
+            "5": 2
+          }
+        },
+        {
+          "id": "1.4",
+          "statement": "Erkek aile bireyleri tarla işlerinde kadınlara yeterince destek ve yardımcı olmaktadır.",
+          "n": 20,
+          "mean": 3.0,
+          "distribution": {
+            "1": 0,
+            "2": 7,
+            "3": 9,
+            "4": 1,
+            "5": 3
+          }
+        },
+        {
+          "id": "1.5",
+          "statement": "Aile içinde tarımsal iş dağılımı yapılırken kadınların fiziki durumu gözetilmektedir.",
+          "n": 20,
+          "mean": 3.65,
+          "distribution": {
+            "1": 0,
+            "2": 3,
+            "3": 2,
+            "4": 14,
+            "5": 1
+          }
+        }
+      ],
+      "lowestItem": {
+        "id": "1.2",
+        "mean": 2.05,
+        "statement": "Hasat ve ürün toplama zamanlarında kadın üreticilerin çalışma süresi günde 12 saati aşmaktadır."
+      },
+      "highestItem": {
+        "id": "1.5",
+        "mean": 3.65,
+        "statement": "Aile içinde tarımsal iş dağılımı yapılırken kadınların fiziki durumu gözetilmektedir."
+      },
+      "tier": "medium"
+    },
+    {
+      "id": 2,
+      "title": "Karar Alma ve Planlama Süreçleri",
+      "fullTitle": "2. Karar Alma ve Planlama Süreçleri",
+      "average": 2.45,
+      "level": "Katılmıyorum",
+      "items": [
+        {
+          "id": "2.1",
+          "statement": "Hangi arazide hangi ürünün yetiştirileceğine kadın ve erkek birlikte karar verir.",
+          "n": 20,
+          "mean": 2.65,
+          "distribution": {
+            "1": 3,
+            "2": 9,
+            "3": 1,
+            "4": 6,
+            "5": 1
+          }
+        },
+        {
+          "id": "2.2",
+          "statement": "Tohum, gübre ve zirai ilaç markası seçiminde kadınların görüşü dikkate alınır.",
+          "n": 20,
+          "mean": 2.55,
+          "distribution": {
+            "1": 3,
+            "2": 10,
+            "3": 1,
+            "4": 5,
+            "5": 1
+          }
+        },
+        {
+          "id": "2.3",
+          "statement": "Yeni bir tarım teknolojisi veya makine alınırken kadınların onay ve önerisi sorulur.",
+          "n": 20,
+          "mean": 2.5,
+          "distribution": {
+            "1": 2,
+            "2": 11,
+            "3": 3,
+            "4": 3,
+            "5": 1
+          }
+        },
+        {
+          "id": "2.4",
+          "statement": "Tarımsal üretimde karşılaşılan krizlerde kadınların çözüm önerileri uygulanmaktadır.",
+          "n": 20,
+          "mean": 2.4,
+          "distribution": {
+            "1": 1,
+            "2": 12,
+            "3": 5,
+            "4": 2,
+            "5": 0
+          }
+        },
+        {
+          "id": "2.5",
+          "statement": "Kadınlar işletmenin gelecek 5 yıllık üretim ve yatırım hedeflerinde söz sahibidir.",
+          "n": 20,
+          "mean": 2.15,
+          "distribution": {
+            "1": 3,
+            "2": 12,
+            "3": 4,
+            "4": 1,
+            "5": 0
+          }
+        }
+      ],
+      "lowestItem": {
+        "id": "2.5",
+        "mean": 2.15,
+        "statement": "Kadınlar işletmenin gelecek 5 yıllık üretim ve yatırım hedeflerinde söz sahibidir."
+      },
+      "highestItem": {
+        "id": "2.1",
+        "mean": 2.65,
+        "statement": "Hangi arazide hangi ürünün yetiştirileceğine kadın ve erkek birlikte karar verir."
+      },
+      "tier": "low"
+    },
+    {
+      "id": 3,
+      "title": "Gelir Yönetimi ve Bütçe Kontrolü",
+      "fullTitle": "3. Gelir Yönetimi ve Bütçe Kontrolü",
+      "average": 2.65,
+      "level": "Kararsızım",
+      "items": [
+        {
+          "id": "3.1",
+          "statement": "Ürün satışından elde edilen toplam gelirin ne şekilde harcanacağına ortak karar verilir.",
+          "n": 20,
+          "mean": 2.45,
+          "distribution": {
+            "1": 1,
+            "2": 12,
+            "3": 4,
+            "4": 3,
+            "5": 0
+          }
+        },
+        {
+          "id": "3.2",
+          "statement": "Kadın üreticiler tarımsal kazançtan kendi kişisel harcamaları için serbestçe pay alabilir.",
+          "n": 20,
+          "mean": 2.95,
+          "distribution": {
+            "1": 0,
+            "2": 6,
+            "3": 9,
+            "4": 5,
+            "5": 0
+          }
+        },
+        {
+          "id": "3.3",
+          "statement": "İşletmenin banka hesabı, birikimleri ve borçlanma süreçleri kadın tarafından da takip edilir.",
+          "n": 20,
+          "mean": 2.3,
+          "distribution": {
+            "1": 1,
+            "2": 14,
+            "3": 3,
+            "4": 2,
+            "5": 0
+          }
+        },
+        {
+          "id": "3.4",
+          "statement": "Hayvansal ürün (süt, peynir, yumurta vb.) satış gelirleri doğrudan kadının kontrolündedir.",
+          "n": 20,
+          "mean": 3.15,
+          "distribution": {
+            "1": 0,
+            "2": 6,
+            "3": 5,
+            "4": 9,
+            "5": 0
+          }
+        },
+        {
+          "id": "3.5",
+          "statement": "Aile bütçesinde acil durumlar için ayrılan ihtiyat birikimleri kadının yönetimindedir.",
+          "n": 20,
+          "mean": 2.4,
+          "distribution": {
+            "1": 2,
+            "2": 10,
+            "3": 6,
+            "4": 2,
+            "5": 0
+          }
+        }
+      ],
+      "lowestItem": {
+        "id": "3.3",
+        "mean": 2.3,
+        "statement": "İşletmenin banka hesabı, birikimleri ve borçlanma süreçleri kadın tarafından da takip edilir."
+      },
+      "highestItem": {
+        "id": "3.4",
+        "mean": 3.15,
+        "statement": "Hayvansal ürün (süt, peynir, yumurta vb.) satış gelirleri doğrudan kadının kontrolündedir."
+      },
+      "tier": "medium"
+    },
+    {
+      "id": 4,
+      "title": "Tarımsal Eğitim ve Yayım Hizmetlerine Erişim",
+      "fullTitle": "4. Tarımsal Eğitim ve Yayım Hizmetlerine Erişim",
+      "average": 2.56,
+      "level": "Katılmıyorum",
+      "items": [
+        {
+          "id": "4.1",
+          "statement": "İl/İlçe Tarım Müdürlükleri tarafından düzenlenen eğitim seminerleri kadınlara yöneliktir.",
+          "n": 20,
+          "mean": 2.4,
+          "distribution": {
+            "1": 3,
+            "2": 7,
+            "3": 9,
+            "4": 1,
+            "5": 0
+          }
+        },
+        {
+          "id": "4.2",
+          "statement": "Tarımsal yayım personeli (ziraat mühendisleri vb.) köye geldiğinde kadınlarla doğrudan görüşür.",
+          "n": 20,
+          "mean": 2.4,
+          "distribution": {
+            "1": 2,
+            "2": 8,
+            "3": 10,
+            "4": 0,
+            "5": 0
+          }
+        },
+        {
+          "id": "4.3",
+          "statement": "Çiftçi kurslarının saatleri ve yeri kadınların ev/hayvan bakımı saatlerine uygun düzenlenir.",
+          "n": 20,
+          "mean": 2.7,
+          "distribution": {
+            "1": 1,
+            "2": 5,
+            "3": 13,
+            "4": 1,
+            "5": 0
+          }
+        },
+        {
+          "id": "4.4",
+          "statement": "Kadın üreticiler tarımsal eğitim faaliyetlerine katılma konusunda ailelerinden destek görür.",
+          "n": 20,
+          "mean": 2.7,
+          "distribution": {
+            "1": 2,
+            "2": 5,
+            "3": 10,
+            "4": 3,
+            "5": 0
+          }
+        },
+        {
+          "id": "4.5",
+          "statement": "Düzenlenen tarımsal gezi, fuar ve teknik saha incelemelerine kadın üreticiler dahil edilir.",
+          "n": 20,
+          "mean": 2.6,
+          "distribution": {
+            "1": 2,
+            "2": 5,
+            "3": 12,
+            "4": 1,
+            "5": 0
+          }
+        }
+      ],
+      "lowestItem": {
+        "id": "4.1",
+        "mean": 2.4,
+        "statement": "İl/İlçe Tarım Müdürlükleri tarafından düzenlenen eğitim seminerleri kadınlara yöneliktir."
+      },
+      "highestItem": {
+        "id": "4.4",
+        "mean": 2.7,
+        "statement": "Kadın üreticiler tarımsal eğitim faaliyetlerine katılma konusunda ailelerinden destek görür."
+      },
+      "tier": "low"
+    },
+    {
+      "id": 5,
+      "title": "Bilgi Kaynakları ve Dijital Okuryazarlık",
+      "fullTitle": "5. Bilgi Kaynakları ve Dijital Okuryazarlık",
+      "average": 3.23,
+      "level": "Kararsızım",
+      "items": [
+        {
+          "id": "5.1",
+          "statement": "Tarımsal hava durumu, ürün fiyatı ve hastalık uyarıları mobil telefonla takip edilir.",
+          "n": 20,
+          "mean": 3.75,
+          "distribution": {
+            "1": 0,
+            "2": 1,
+            "3": 5,
+            "4": 12,
+            "5": 2
+          }
+        },
+        {
+          "id": "5.2",
+          "statement": "Kadın üreticiler sosyal medyadaki (YouTube, Facebook vb.) tarım gruplarından bilgi edinir.",
+          "n": 20,
+          "mean": 3.2,
+          "distribution": {
+            "1": 2,
+            "2": 1,
+            "3": 9,
+            "4": 7,
+            "5": 1
+          }
+        },
+        {
+          "id": "5.3",
+          "statement": "Tarımsal mobil uygulamaları (E-Devlet, ÇKS, Tarım Cebimde) kullanma becerim yüksektir.",
+          "n": 20,
+          "mean": 3.8,
+          "distribution": {
+            "1": 0,
+            "2": 2,
+            "3": 2,
+            "4": 14,
+            "5": 2
+          }
+        },
+        {
+          "id": "5.4",
+          "statement": "Köydeki diğer tecrübeli kadın üreticilerle sürekli bilgi ve tecrübe alışverişi yapılır.",
+          "n": 20,
+          "mean": 2.85,
+          "distribution": {
+            "1": 1,
+            "2": 4,
+            "3": 12,
+            "4": 3,
+            "5": 0
+          }
+        },
+        {
+          "id": "5.5",
+          "statement": "Ziraat bayilerinden alınan teknik öneriler kadın üreticiler tarafından doğrudan uygulanır.",
+          "n": 20,
+          "mean": 2.55,
+          "distribution": {
+            "1": 1,
+            "2": 7,
+            "3": 12,
+            "4": 0,
+            "5": 0
+          }
+        }
+      ],
+      "lowestItem": {
+        "id": "5.5",
+        "mean": 2.55,
+        "statement": "Ziraat bayilerinden alınan teknik öneriler kadın üreticiler tarafından doğrudan uygulanır."
+      },
+      "highestItem": {
+        "id": "5.3",
+        "mean": 3.8,
+        "statement": "Tarımsal mobil uygulamaları (E-Devlet, ÇKS, Tarım Cebimde) kullanma becerim yüksektir."
+      },
+      "tier": "medium"
+    },
+    {
+      "id": 6,
+      "title": "Finansal Destek, Kredi ve Teşvik Erişimi",
+      "fullTitle": "6. Finansal Destek, Kredi ve Teşvik Erişimi",
+      "average": 2.75,
+      "level": "Kararsızım",
+      "items": [
+        {
+          "id": "6.1",
+          "statement": "Kadın çiftçilere sunulan Devlet destekli hibeler ve genç çiftçi projeleri takip edilir.",
+          "n": 20,
+          "mean": 2.75,
+          "distribution": {
+            "1": 1,
+            "2": 5,
+            "3": 12,
+            "4": 2,
+            "5": 0
+          }
+        },
+        {
+          "id": "6.2",
+          "statement": "Tarım kredi kooperatifleri veya bankalardan tarımsal kredi alma süreçleri bilinmektedir.",
+          "n": 20,
+          "mean": 2.95,
+          "distribution": {
+            "1": 0,
+            "2": 4,
+            "3": 13,
+            "4": 3,
+            "5": 0
+          }
+        },
+        {
+          "id": "6.3",
+          "statement": "Kadınların kendi adlarına mülk/tapu olmaması kredi başvurularını olumsuz etkilemektedir.",
+          "n": 20,
+          "mean": 2.9,
+          "distribution": {
+            "1": 0,
+            "2": 4,
+            "3": 14,
+            "4": 2,
+            "5": 0
+          }
+        },
+        {
+          "id": "6.4",
+          "statement": "Kadın üreticiler teşvik ve hibe başvurularında bürokratik evrak işlerini tek başına tamamlayabilir.",
+          "n": 20,
+          "mean": 2.55,
+          "distribution": {
+            "1": 2,
+            "2": 6,
+            "3": 11,
+            "4": 1,
+            "5": 0
+          }
+        },
+        {
+          "id": "6.5",
+          "statement": "Kadın girişimcilere yönelik özel pozitif ayrımcılık sağlayan tarımsal fonlar yeterlidir.",
+          "n": 20,
+          "mean": 2.6,
+          "distribution": {
+            "1": 2,
+            "2": 5,
+            "3": 12,
+            "4": 1,
+            "5": 0
+          }
+        }
+      ],
+      "lowestItem": {
+        "id": "6.4",
+        "mean": 2.55,
+        "statement": "Kadın üreticiler teşvik ve hibe başvurularında bürokratik evrak işlerini tek başına tamamlayabilir."
+      },
+      "highestItem": {
+        "id": "6.2",
+        "mean": 2.95,
+        "statement": "Tarım kredi kooperatifleri veya bankalardan tarımsal kredi alma süreçleri bilinmektedir."
+      },
+      "tier": "medium"
+    },
+    {
+      "id": 7,
+      "title": "Mekanizasyon ve Teknolojik Araç Kullanımı",
+      "fullTitle": "7. Mekanizasyon ve Teknolojik Araç Kullanımı",
+      "average": 2.89,
+      "level": "Kararsızım",
+      "items": [
+        {
+          "id": "7.1",
+          "statement": "İşletmedeki traktör ve temel tarım ekipmanları kadınlar tarafından aktif olarak kullanılır.",
+          "n": 20,
+          "mean": 2.15,
+          "distribution": {
+            "1": 3,
+            "2": 14,
+            "3": 1,
+            "4": 1,
+            "5": 1
+          }
+        },
+        {
+          "id": "7.2",
+          "statement": "Otomatik sulama, damla sulama ve vana sistemlerinin yönetimi kadınlarca yapılabilir.",
+          "n": 20,
+          "mean": 2.25,
+          "distribution": {
+            "1": 2,
+            "2": 14,
+            "3": 2,
+            "4": 1,
+            "5": 1
+          }
+        },
+        {
+          "id": "7.3",
+          "statement": "Modern süt sağım makineleri ve soğutma tanklarının bakımı kadın üreticiye aittir.",
+          "n": 20,
+          "mean": 2.4,
+          "distribution": {
+            "1": 3,
+            "2": 12,
+            "3": 2,
+            "4": 0,
+            "5": 3
+          }
+        },
+        {
+          "id": "7.4",
+          "statement": "Yeni nesil teknolojik aletler tarımdaki beden gücü ihtiyacını azaltarak kadını rahatlatmaktadır.",
+          "n": 20,
+          "mean": 3.85,
+          "distribution": {
+            "1": 0,
+            "2": 3,
+            "3": 0,
+            "4": 14,
+            "5": 3
+          }
+        },
+        {
+          "id": "7.5",
+          "statement": "Tarımsal makinelerin kullanımı sırasında kadın üreticiler güvenlik riski yaşamaktadır.",
+          "n": 20,
+          "mean": 3.8,
+          "distribution": {
+            "1": 0,
+            "2": 1,
+            "3": 4,
+            "4": 13,
+            "5": 2
+          }
+        }
+      ],
+      "lowestItem": {
+        "id": "7.1",
+        "mean": 2.15,
+        "statement": "İşletmedeki traktör ve temel tarım ekipmanları kadınlar tarafından aktif olarak kullanılır."
+      },
+      "highestItem": {
+        "id": "7.4",
+        "mean": 3.85,
+        "statement": "Yeni nesil teknolojik aletler tarımdaki beden gücü ihtiyacını azaltarak kadını rahatlatmaktadır."
+      },
+      "tier": "medium"
+    },
+    {
+      "id": 8,
+      "title": "Pazarlama, Satış ve Ticari Ağlar",
+      "fullTitle": "8. Pazarlama, Satış ve Ticari Ağlar",
+      "average": 2.79,
+      "level": "Kararsızım",
+      "items": [
+        {
+          "id": "8.1",
+          "statement": "Yetiştirilen tarımsal veya hayvansal ürünlerin pazara götürülmesinde kadınlar rol alır.",
+          "n": 20,
+          "mean": 2.65,
+          "distribution": {
+            "1": 1,
+            "2": 12,
+            "3": 3,
+            "4": 1,
+            "5": 3
+          }
+        },
+        {
+          "id": "8.2",
+          "statement": "Ürün satış fiyatının belirlenmesinde ve alıcılarla (tüccar, hal vb.) pazarlıkta kadın söz sahibidir.",
+          "n": 20,
+          "mean": 2.25,
+          "distribution": {
+            "1": 1,
+            "2": 15,
+            "3": 2,
+            "4": 2,
+            "5": 0
+          }
+        },
+        {
+          "id": "8.3",
+          "statement": "Yerel semt pazarlarında doğrudan tüketiciye ürün satışı kadınlar tarafından yürütülür.",
+          "n": 20,
+          "mean": 2.25,
+          "distribution": {
+            "1": 1,
+            "2": 15,
+            "3": 3,
+            "4": 0,
+            "5": 1
+          }
+        },
+        {
+          "id": "8.4",
+          "statement": "İnternet ve sosyal medya üzerinden doğrudan tüketiciye e-ticaret/satış yapma potansiyeli vardır.",
+          "n": 20,
+          "mean": 4.0,
+          "distribution": {
+            "1": 0,
+            "2": 0,
+            "3": 3,
+            "4": 14,
+            "5": 3
+          }
+        }
+      ],
+      "lowestItem": {
+        "id": "8.2",
+        "mean": 2.25,
+        "statement": "Ürün satış fiyatının belirlenmesinde ve alıcılarla (tüccar, hal vb.) pazarlıkta kadın söz sahibidir."
+      },
+      "highestItem": {
+        "id": "8.4",
+        "mean": 4.0,
+        "statement": "İnternet ve sosyal medya üzerinden doğrudan tüketiciye e-ticaret/satış yapma potansiyeli vardır."
+      },
+      "tier": "medium"
+    },
+    {
+      "id": 9,
+      "title": "Hayvancılık ve Ahır Yönetimi",
+      "fullTitle": "9. Hayvancılık ve Ahır Yönetimi",
+      "average": 3.81,
+      "level": "Katılıyorum",
+      "items": [
+        {
+          "id": "9.1",
+          "statement": "Hayvanların günlük yemlenmesi, sulanması ve temizliği kadınların temel sorumluluğundadır.",
+          "n": 20,
+          "mean": 4.15,
+          "distribution": {
+            "1": 0,
+            "2": 0,
+            "3": 2,
+            "4": 13,
+            "5": 5
+          }
+        },
+        {
+          "id": "9.2",
+          "statement": "Sağım ve süt işleme (yoğurt, peynir, tereyağı üretimi) süreçleri kadın üretici tarafından yapılır.",
+          "n": 20,
+          "mean": 4.0,
+          "distribution": {
+            "1": 0,
+            "2": 1,
+            "3": 2,
+            "4": 13,
+            "5": 4
+          }
+        },
+        {
+          "id": "9.3",
+          "statement": "Hayvan hastalıklarının tespiti, aşı takibi ve veteriner çağırma kararını kadınlar alabilir.",
+          "n": 20,
+          "mean": 3.25,
+          "distribution": {
+            "1": 1,
+            "2": 1,
+            "3": 10,
+            "4": 8,
+            "5": 0
+          }
+        },
+        {
+          "id": "9.4",
+          "statement": "Doğum yapan hayvanların bakımı ve buzağı/kuzu beslemesi tamamen kadınlara aittir.",
+          "n": 20,
+          "mean": 3.75,
+          "distribution": {
+            "1": 0,
+            "2": 0,
+            "3": 5,
+            "4": 15,
+            "5": 0
+          }
+        },
+        {
+          "id": "9.5",
+          "statement": "Kümes hayvanlarının yetiştirilmesi ve bakımı işletmede kadınlar için önemli bir gelir kaynağıdır.",
+          "n": 20,
+          "mean": 3.9,
+          "distribution": {
+            "1": 0,
+            "2": 0,
+            "3": 3,
+            "4": 16,
+            "5": 1
+          }
+        }
+      ],
+      "lowestItem": {
+        "id": "9.3",
+        "mean": 3.25,
+        "statement": "Hayvan hastalıklarının tespiti, aşı takibi ve veteriner çağırma kararını kadınlar alabilir."
+      },
+      "highestItem": {
+        "id": "9.1",
+        "mean": 4.15,
+        "statement": "Hayvanların günlük yemlenmesi, sulanması ve temizliği kadınların temel sorumluluğundadır."
+      },
+      "tier": "high"
+    },
+    {
+      "id": 10,
+      "title": "Örgütlenme, Kooperatifçilik ve Sosyal Ağlar",
+      "fullTitle": "10. Örgütlenme, Kooperatifçilik ve Sosyal Ağlar",
+      "average": 2.77,
+      "level": "Kararsızım",
+      "items": [
+        {
+          "id": "10.1",
+          "statement": "Köyde kadınların kurduğu veya üye olduğu tarımsal kalkınma kooperatifleri bulunmaktadır.",
+          "n": 20,
+          "mean": 2.25,
+          "distribution": {
+            "1": 2,
+            "2": 13,
+            "3": 3,
+            "4": 2,
+            "5": 0
+          }
+        },
+        {
+          "id": "10.2",
+          "statement": "Kadın üreticilerin kooperatif yönetiminde aktif görev alması desteklenmektedir.",
+          "n": 20,
+          "mean": 2.4,
+          "distribution": {
+            "1": 1,
+            "2": 11,
+            "3": 7,
+            "4": 1,
+            "5": 0
+          }
+        },
+        {
+          "id": "10.3",
+          "statement": "Ziraat Odasına kayıtlı olma ve çiftçi belgesi sahipliğinde kadınlar ön plandadır.",
+          "n": 19,
+          "mean": 2.58,
+          "distribution": {
+            "1": 2,
+            "2": 6,
+            "3": 10,
+            "4": 0,
+            "5": 1
+          }
+        },
+        {
+          "id": "10.4",
+          "statement": "İmece usulü yardımlaşma geleneği kadın üreticilerin iş yükünü önemli ölçüde hafifletir.",
+          "n": 20,
+          "mean": 3.3,
+          "distribution": {
+            "1": 1,
+            "2": 1,
+            "3": 9,
+            "4": 9,
+            "5": 0
+          }
+        },
+        {
+          "id": "10.5",
+          "statement": "Kadın üretici birlikleri ürünlerin hak ettiği değerden satılmasında kritik bir roldedir.",
+          "n": 19,
+          "mean": 3.32,
+          "distribution": {
+            "1": 0,
+            "2": 2,
+            "3": 9,
+            "4": 8,
+            "5": 0
+          }
+        }
+      ],
+      "lowestItem": {
+        "id": "10.1",
+        "mean": 2.25,
+        "statement": "Köyde kadınların kurduğu veya üye olduğu tarımsal kalkınma kooperatifleri bulunmaktadır."
+      },
+      "highestItem": {
+        "id": "10.5",
+        "mean": 3.32,
+        "statement": "Kadın üretici birlikleri ürünlerin hak ettiği değerden satılmasında kritik bir roldedir."
+      },
+      "tier": "medium"
+    },
+    {
+      "id": 11,
+      "title": "İş Sağlığı, Güvenliği ve Çalışma Koşulları",
+      "fullTitle": "11. İş Sağlığı, Güvenliği ve Çalışma Koşulları",
+      "average": 3.85,
+      "level": "Katılıyorum",
+      "items": [
+        {
+          "id": "11.1",
+          "statement": "Tarımsal ilaçlama (pestisit) yapılırken maske, eldiven gibi koruyucu ekipman kullanılır.",
+          "n": 20,
+          "mean": 4.1,
+          "distribution": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 18,
+            "5": 2
+          }
+        },
+        {
+          "id": "11.2",
+          "statement": "Ağır yük kaldırma ve zorlu tarlada çalışma koşulları kadınlarda kronik sağlık sorunlarına yol açar.",
+          "n": 20,
+          "mean": 4.15,
+          "distribution": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 17,
+            "5": 3
+          }
+        },
+        {
+          "id": "11.3",
+          "statement": "Tarımda çalışan kadınların kendilerine ait bağımsız bir sosyal güvencesi (Bağ-Kur/SGK) vardır.",
+          "n": 20,
+          "mean": 2.8,
+          "distribution": {
+            "1": 0,
+            "2": 11,
+            "3": 2,
+            "4": 7,
+            "5": 0
+          }
+        },
+        {
+          "id": "11.4",
+          "statement": "Sıcakta ve olumsuz hava şartlarında uzun süre çalışmak kadın üreticileri bedenen zorlar.",
+          "n": 20,
+          "mean": 4.25,
+          "distribution": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 15,
+            "5": 5
+          }
+        },
+        {
+          "id": "11.5",
+          "statement": "İş kazalarına karşı tarımsal çalışma alanlarında gerekli güvenlik önlemleri alınmaktadır.",
+          "n": 20,
+          "mean": 3.95,
+          "distribution": {
+            "1": 0,
+            "2": 0,
+            "3": 3,
+            "4": 15,
+            "5": 2
+          }
+        }
+      ],
+      "lowestItem": {
+        "id": "11.3",
+        "mean": 2.8,
+        "statement": "Tarımda çalışan kadınların kendilerine ait bağımsız bir sosyal güvencesi (Bağ-Kur/SGK) vardır."
+      },
+      "highestItem": {
+        "id": "11.4",
+        "mean": 4.25,
+        "statement": "Sıcakta ve olumsuz hava şartlarında uzun süre çalışmak kadın üreticileri bedenen zorlar."
+      },
+      "tier": "high"
+    },
+    {
+      "id": 12,
+      "title": "İklim Değişimi, Su Yönetimi ve Sürdürülebilirlik",
+      "fullTitle": "12. İklim Değişimi, Su Yönetimi ve Sürdürülebilirlik",
+      "average": 2.63,
+      "level": "Kararsızım",
+      "items": [
+        {
+          "id": "12.1",
+          "statement": "Kuraklık ve su kısıtı konusunda kadın üreticiler yeterli bilgi bilincine sahiptir.",
+          "n": 20,
+          "mean": 2.75,
+          "distribution": {
+            "1": 1,
+            "2": 8,
+            "3": 6,
+            "4": 5,
+            "5": 0
+          }
+        },
+        {
+          "id": "12.2",
+          "statement": "Tarımda su tasarruflu tekniklerin (damla sulama vb.) uygulanmasında kadınlar öncülük eder.",
+          "n": 20,
+          "mean": 2.2,
+          "distribution": {
+            "1": 2,
+            "2": 14,
+            "3": 2,
+            "4": 2,
+            "5": 0
+          }
+        },
+        {
+          "id": "12.3",
+          "statement": "Doğal atıkların (gübre, kompost vb.) dönüştürülmesi ve değerlendirilmesi yapılmaktadır.",
+          "n": 20,
+          "mean": 3.05,
+          "distribution": {
+            "1": 1,
+            "2": 7,
+            "3": 2,
+            "4": 10,
+            "5": 0
+          }
+        },
+        {
+          "id": "12.4",
+          "statement": "İklim değişikliklerinin neden olduğu rekolte kayıpları kadınların kaygısını artırmaktadır.",
+          "n": 20,
+          "mean": 2.9,
+          "distribution": {
+            "1": 1,
+            "2": 8,
+            "3": 4,
+            "4": 6,
+            "5": 1
+          }
+        },
+        {
+          "id": "12.5",
+          "statement": "Ata tohumlarının korunması ve çoğaltılması işi kadın üreticiler tarafından sürdürülür.",
+          "n": 20,
+          "mean": 2.25,
+          "distribution": {
+            "1": 3,
+            "2": 12,
+            "3": 3,
+            "4": 1,
+            "5": 1
+          }
+        }
+      ],
+      "lowestItem": {
+        "id": "12.2",
+        "mean": 2.2,
+        "statement": "Tarımda su tasarruflu tekniklerin (damla sulama vb.) uygulanmasında kadınlar öncülük eder."
+      },
+      "highestItem": {
+        "id": "12.3",
+        "mean": 3.05,
+        "statement": "Doğal atıkların (gübre, kompost vb.) dönüştürülmesi ve değerlendirilmesi yapılmaktadır."
+      },
+      "tier": "medium"
+    },
+    {
+      "id": 13,
+      "title": "Toplumsal Statü, Takdir ve Algı",
+      "fullTitle": "13. Toplumsal Statü, Takdir ve Algı",
+      "average": 3.57,
+      "level": "Katılıyorum",
+      "items": [
+        {
+          "id": "13.1",
+          "statement": "Kadınların tarımsal üretime sunduğu katkı aile bireyleri tarafından takdir edilir.",
+          "n": 20,
+          "mean": 3.75,
+          "distribution": {
+            "1": 0,
+            "2": 1,
+            "3": 3,
+            "4": 16,
+            "5": 0
+          }
+        },
+        {
+          "id": "13.2",
+          "statement": "Köy toplumunda kadın çiftçi kimliği ve mesleği saygın bir konuma sahiptir.",
+          "n": 20,
+          "mean": 3.7,
+          "distribution": {
+            "1": 0,
+            "2": 2,
+            "3": 2,
+            "4": 16,
+            "5": 0
+          }
+        },
+        {
+          "id": "13.3",
+          "statement": "Kadınlar tarımsal faaliyette bulundukça hane içindeki özgüvenleri ve güçleri artmaktadır.",
+          "n": 20,
+          "mean": 3.65,
+          "distribution": {
+            "1": 0,
+            "2": 0,
+            "3": 8,
+            "4": 11,
+            "5": 1
+          }
+        },
+        {
+          "id": "13.4",
+          "statement": "Kadının çiftçi olarak görülmeyip sadece 'ücretsiz aile işçisi' sayılması rahatsız edicidir.",
+          "n": 20,
+          "mean": 3.65,
+          "distribution": {
+            "1": 1,
+            "2": 2,
+            "3": 2,
+            "4": 13,
+            "5": 2
+          }
+        },
+        {
+          "id": "13.5",
+          "statement": "Başarılı kadın üreticiler örnek gösterilerek köydeki diğer kadınlar teşvik edilmektedir.",
+          "n": 20,
+          "mean": 3.1,
+          "distribution": {
+            "1": 0,
+            "2": 2,
+            "3": 14,
+            "4": 4,
+            "5": 0
+          }
+        }
+      ],
+      "lowestItem": {
+        "id": "13.5",
+        "mean": 3.1,
+        "statement": "Başarılı kadın üreticiler örnek gösterilerek köydeki diğer kadınlar teşvik edilmektedir."
+      },
+      "highestItem": {
+        "id": "13.1",
+        "mean": 3.75,
+        "statement": "Kadınların tarımsal üretime sunduğu katkı aile bireyleri tarafından takdir edilir."
+      },
+      "tier": "high"
+    },
+    {
+      "id": 14,
+      "title": "Zaman Yönetimi ve Yaşam Kalitesi",
+      "fullTitle": "14. Zaman Yönetimi ve Yaşam Kalitesi",
+      "average": 3.75,
+      "level": "Katılıyorum",
+      "items": [
+        {
+          "id": "14.1",
+          "statement": "Kadın üreticiler kendilerine ayırabilecekleri serbest/boş zamana sahiptir.",
+          "n": 20,
+          "mean": 3.9,
+          "distribution": {
+            "1": 0,
+            "2": 0,
+            "3": 2,
+            "4": 18,
+            "5": 0
+          }
+        },
+        {
+          "id": "14.2",
+          "statement": "Tarımsal yoğunluk nedeniyle dinlenme ve tatil yapma imkanı bulunmamaktadır.",
+          "n": 20,
+          "mean": 3.75,
+          "distribution": {
+            "1": 0,
+            "2": 0,
+            "3": 7,
+            "4": 11,
+            "5": 2
+          }
+        },
+        {
+          "id": "14.3",
+          "statement": "Sosyal aktivitelere, komşu ziyaretlerine ve kültürel etkinliklere vakit ayrılabilmektedir.",
+          "n": 20,
+          "mean": 3.9,
+          "distribution": {
+            "1": 0,
+            "2": 0,
+            "3": 4,
+            "4": 14,
+            "5": 2
+          }
+        },
+        {
+          "id": "14.4",
+          "statement": "Yoğun çalışma temposu aile içi iletişimi ve çocuk ilgisini olumsuz etkilemektedir.",
+          "n": 20,
+          "mean": 3.7,
+          "distribution": {
+            "1": 0,
+            "2": 0,
+            "3": 7,
+            "4": 12,
+            "5": 1
+          }
+        },
+        {
+          "id": "14.5",
+          "statement": "İşletmede teknoloji kullanımı kadınların yaşam kalitesini ve konforunu gözle görülür artırmıştır.",
+          "n": 20,
+          "mean": 3.5,
+          "distribution": {
+            "1": 0,
+            "2": 1,
+            "3": 10,
+            "4": 7,
+            "5": 2
+          }
+        }
+      ],
+      "lowestItem": {
+        "id": "14.5",
+        "mean": 3.5,
+        "statement": "İşletmede teknoloji kullanımı kadınların yaşam kalitesini ve konforunu gözle görülür artırmıştır."
+      },
+      "highestItem": {
+        "id": "14.3",
+        "mean": 3.9,
+        "statement": "Sosyal aktivitelere, komşu ziyaretlerine ve kültürel etkinliklere vakit ayrılabilmektedir."
+      },
+      "tier": "high"
+    },
+    {
+      "id": 15,
+      "title": "Gelecek Beklentileri ve Genç Nesil Niyeti",
+      "fullTitle": "15. Gelecek Beklentileri ve Genç Nesil Niyeti",
+      "average": 4.15,
+      "level": "Katılıyorum",
+      "items": [
+        {
+          "id": "15.1",
+          "statement": "Kız çocuklarının tarımsal üretimi öğrenmesi ve köyde kalması istenmektedir.",
+          "n": 20,
+          "mean": 3.05,
+          "distribution": {
+            "1": 0,
+            "2": 2,
+            "3": 16,
+            "4": 1,
+            "5": 1
+          }
+        },
+        {
+          "id": "15.2",
+          "statement": "Tarımsal üretimin gelecekte daha karlı ve sürdürülebilir bir meslek olacağına inanılmaktadır.",
+          "n": 20,
+          "mean": 4.3,
+          "distribution": {
+            "1": 0,
+            "2": 0,
+            "3": 4,
+            "4": 6,
+            "5": 10
+          }
+        },
+        {
+          "id": "15.3",
+          "statement": "Köyden kente göç etme isteğinin temelinde tarımdaki ekonomik belirsizlikler yatmaktadır.",
+          "n": 20,
+          "mean": 4.7,
+          "distribution": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 6,
+            "5": 14
+          }
+        },
+        {
+          "id": "15.4",
+          "statement": "Kadınlara yönelik özel devlet teşvikleri artarsa köyde kalma oranı yükselecektir.",
+          "n": 20,
+          "mean": 4.45,
+          "distribution": {
+            "1": 0,
+            "2": 1,
+            "3": 3,
+            "4": 2,
+            "5": 14
+          }
+        },
+        {
+          "id": "15.5",
+          "statement": "Tarımda modernleşme ve eğitim sağlandığı takdirde genç nüfus çiftçiliğe yönelecektir.",
+          "n": 20,
+          "mean": 4.25,
+          "distribution": {
+            "1": 0,
+            "2": 1,
+            "3": 3,
+            "4": 6,
+            "5": 10
+          }
+        }
+      ],
+      "lowestItem": {
+        "id": "15.1",
+        "mean": 3.05,
+        "statement": "Kız çocuklarının tarımsal üretimi öğrenmesi ve köyde kalması istenmektedir."
+      },
+      "highestItem": {
+        "id": "15.3",
+        "mean": 4.7,
+        "statement": "Köyden kente göç etme isteğinin temelinde tarımdaki ekonomik belirsizlikler yatmaktadır."
+      },
+      "tier": "high"
+    }
+  ]
+}
