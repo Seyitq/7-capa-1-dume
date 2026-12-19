@@ -157,6 +157,7 @@ export interface GalleryImage {
   category: string;
   categorySlug: string;
   extension: string;
+  mediaType: "image" | "video";
 }
 
 export interface QuizQuestion {

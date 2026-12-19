@@ -5,9 +5,11 @@ import { AnimatePresence, motion } from "framer-motion";
 import {
   ChevronLeft,
   ChevronRight,
+  Film,
   FolderOpen,
   Image as ImageIcon,
   Maximize2,
+  Play,
   X,
 } from "lucide-react";
 import type { GalleryImage } from "@/lib/types";
@@ -16,8 +18,11 @@ interface GalleryClientProps {
   images: GalleryImage[];
 }
 
+type MediaFilter = "all" | "image" | "video";
+
 export function GalleryClient({ images }: GalleryClientProps) {
   const [category, setCategory] = useState<string>("Tümü");
+  const [mediaFilter, setMediaFilter] = useState<MediaFilter>("all");
   const [lightboxIdx, setLightboxIdx] = useState<number | null>(null);
 
   const categories = useMemo(() => {
@@ -27,9 +32,25 @@ export function GalleryClient({ images }: GalleryClientProps) {
   }, [images]);
 
   const filtered = useMemo(() => {
-    if (category === "Tümü") return images;
-    return images.filter((i) => i.category === category);
-  }, [images, category]);
+    return images.filter((item) => {
+      if (category !== "Tümü" && item.category !== category) return false;
+      if (mediaFilter !== "all" && item.mediaType !== mediaFilter) return false;
+      return true;
+    });
+  }, [images, category, mediaFilter]);
+
+  const photoCount = useMemo(
+    () => filtered.filter((i) => i.mediaType === "image").length,
+    [filtered]
+  );
+  const videoCount = useMemo(
+    () => filtered.filter((i) => i.mediaType === "video").length,
+    [filtered]
+  );
+  const hasVideos = useMemo(
+    () => images.some((i) => i.mediaType === "video"),
+    [images]
+  );
 
   useEffect(() => {
     if (lightboxIdx === null) return;
@@ -50,7 +71,7 @@ export function GalleryClient({ images }: GalleryClientProps) {
     return () => window.removeEventListener("keydown", onKey);
   }, [lightboxIdx, filtered.length]);
 
-  const activeImage =
+  const activeItem =
     lightboxIdx !== null ? filtered[lightboxIdx] ?? null : null;
 
   if (images.length === 0) {
@@ -61,21 +82,23 @@ export function GalleryClient({ images }: GalleryClientProps) {
             <FolderOpen className="h-8 w-8" />
           </div>
           <h2 className="mt-5 font-serif text-2xl font-semibold text-linen sm:text-3xl">
-            Fotoğraflarınızı{" "}
+            Fotoğraf ve videolarınızı{" "}
             <code className="rounded-lg bg-pine px-2.5 py-1 font-mono text-xl text-melon">
               /public/gallery/
             </code>{" "}
             klasörüne sürükleyip bırakın
           </h2>
           <p className="mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-linen/75">
-            Hiçbir kod değiştirmeye gerek yoktur. Bu sayfa bir Next.js Server
-            Component olarak{" "}
+            Hiçbir kod değiştirmeye gerek yoktur.{" "}
             <span className="font-mono text-linen">/public/gallery/</span>{" "}
-            klasörünü ve alt klasörlerini (
+            klasörüne (ve alt klasörlerine:{" "}
             <span className="font-mono text-melon">saha/</span>,{" "}
             <span className="font-mono text-melon">anket/</span>,{" "}
-            <span className="font-mono text-melon">ekip/</span>) her yüklemede
-            otomatik tarar.
+            <span className="font-mono text-melon">ekip/</span>) eklenen tüm{" "}
+            <span className="font-mono text-linen">
+              .jpg, .jpeg, .png, .webp, .mp4, .webm
+            </span>{" "}
+            dosyaları otomatik olarak listelenir.
           </p>
 
           <div className="mx-auto mt-8 grid max-w-3xl gap-3 sm:grid-cols-3 text-left">
@@ -83,34 +106,30 @@ export function GalleryClient({ images }: GalleryClientProps) {
               {
                 folder: "/public/gallery/saha/",
                 label: "Saha Çalışması",
-                example: "cumra-kavun-tarlasi.jpg",
-                result: "Çumra Kavun Tarlası",
+                desc: "Tarla, sulama, ürün fotoğrafları ve saha videoları",
               },
               {
                 folder: "/public/gallery/anket/",
                 label: "Anket Görüşmeleri",
-                example: "alibeyhuyugu-gorusme.png",
-                result: "Alibeyhüyüğü Görüşme",
+                desc: "Yüz yüze anket uygulama anlarından kareler",
               },
               {
                 folder: "/public/gallery/ekip/",
                 label: "Ekip & Hazırlık",
-                example: "ekip-saha-gunu.webp",
-                result: "Ekip Saha Günü",
+                desc: "7 Çapa 1 Dümen birlikte çekilen hatıra kareleri",
               },
             ].map((item) => (
               <div
                 key={item.folder}
-                className="rounded-2xl border border-pine-border bg-pine/80 p-4 space-y-2"
+                className="rounded-2xl border border-pine-border bg-pine/80 p-4 space-y-1.5"
               >
                 <p className="font-mono text-[11px] font-semibold text-melon">
                   {item.folder}
                 </p>
                 <p className="text-xs font-medium text-linen">{item.label}</p>
-                <div className="border-t border-pine-border pt-2 text-[11px] text-linen/60">
-                  <p className="font-mono">{item.example}</p>
-                  <p className="text-turquoise">→ &ldquo;{item.result}&rdquo;</p>
-                </div>
+                <p className="text-[11px] leading-relaxed text-linen/60">
+                  {item.desc}
+                </p>
               </div>
             ))}
           </div>
@@ -123,21 +142,21 @@ export function GalleryClient({ images }: GalleryClientProps) {
           </p>
           <div className="columns-1 gap-4 sm:columns-2 lg:columns-3 space-y-4">
             {[
-              { h: "h-56", label: "Saha · Çumra Ovası" },
-              { h: "h-72", label: "Anket · Yüz Yüze Görüşme" },
-              { h: "h-48", label: "Sulama · Apa Barajı & Çarşamba Çayı" },
-              { h: "h-64", label: "Ekip · 7 Çapa 1 Dümen" },
-              { h: "h-52", label: "Ürün · Coğrafi İşaretli Çumra Kavunu" },
-              { h: "h-60", label: "Köy · Alibeyhüyüğü Mahallesi" },
-            ].map((p) => (
+              { h: "h-56", label: "Saha Çalışması" },
+              { h: "h-72", label: "Anket Görüşmeleri" },
+              { h: "h-48", label: "Saha Videosu (.mp4)" },
+              { h: "h-64", label: "Ekip & Hazırlık" },
+              { h: "h-52", label: "Saha Çalışması" },
+              { h: "h-60", label: "Anket Görüşmeleri" },
+            ].map((p, idx) => (
               <div
-                key={p.label}
+                key={`${p.label}-${idx}`}
                 className={`break-inside-avoid flex flex-col items-center justify-center rounded-2xl border border-dashed border-pine-border bg-pine-light/40 ${p.h} p-6 text-center`}
               >
                 <ImageIcon className="h-8 w-8 text-linen/25 mb-2" />
                 <p className="text-xs font-medium text-linen/45">{p.label}</p>
                 <p className="mt-1 font-mono text-[10px] text-linen/30">
-                  .jpg · .jpeg · .png · .webp
+                  .jpg · .jpeg · .png · .webp · .mp4 · .webm
                 </p>
               </div>
             ))}
@@ -149,8 +168,8 @@ export function GalleryClient({ images }: GalleryClientProps) {
 
   return (
     <div className="space-y-8">
-      {/* Category Filters */}
-      <div className="flex flex-wrap items-center justify-between gap-4">
+      {/* Category & Media Type Filters */}
+      <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
         <div className="flex flex-wrap gap-2">
           {categories.map((cat) => (
             <button
@@ -170,45 +189,114 @@ export function GalleryClient({ images }: GalleryClientProps) {
             </button>
           ))}
         </div>
-        <span className="font-mono text-xs text-linen/60 tabular-nums">
-          {filtered.length} fotoğraf listeleniyor
-        </span>
+
+        <div className="flex flex-wrap items-center gap-3">
+          {hasVideos && (
+            <div className="inline-flex rounded-full border border-pine-border bg-pine-light p-1">
+              {(
+                [
+                  { id: "all", label: "Tümü" },
+                  { id: "image", label: "Fotoğraflar" },
+                  { id: "video", label: "Videolar" },
+                ] as const
+              ).map((t) => (
+                <button
+                  key={t.id}
+                  type="button"
+                  onClick={() => {
+                    setMediaFilter(t.id);
+                    setLightboxIdx(null);
+                  }}
+                  className={`rounded-full px-3 py-1 text-[11px] font-semibold transition-all ${
+                    mediaFilter === t.id
+                      ? "bg-melon text-pine"
+                      : "text-linen/75 hover:text-linen"
+                  }`}
+                >
+                  {t.label}
+                </button>
+              ))}
+            </div>
+          )}
+
+          <span className="font-mono text-xs text-linen/60 tabular-nums">
+            {photoCount > 0 && `${photoCount} fotoğraf`}
+            {photoCount > 0 && videoCount > 0 && " · "}
+            {videoCount > 0 && `${videoCount} video`}
+            {photoCount === 0 && videoCount === 0 && "0 öğe"}
+          </span>
+        </div>
       </div>
 
-      {/* Masonry Grid */}
-      <div className="columns-1 gap-4 sm:columns-2 lg:columns-3 space-y-4">
-        {filtered.map((img, idx) => (
-          <button
-            key={img.src}
-            type="button"
-            onClick={() => setLightboxIdx(idx)}
-            className="group relative block w-full break-inside-avoid overflow-hidden rounded-2xl border border-pine-border bg-pine-light text-left shadow-lg focus:outline-none focus:ring-2 focus:ring-melon"
-          >
-            <img
-              src={img.src}
-              alt={img.title}
-              loading="lazy"
-              className="w-full h-auto object-cover transition-transform duration-500 group-hover:scale-105"
-            />
-            <div className="absolute inset-0 bg-gradient-to-t from-pine/90 via-pine/20 to-transparent opacity-85 transition-opacity group-hover:opacity-100" />
-            <div className="absolute right-3 top-3 flex h-8 w-8 items-center justify-center rounded-full bg-pine/70 text-linen opacity-0 backdrop-blur-sm transition-opacity group-hover:opacity-100">
-              <Maximize2 className="h-3.5 w-3.5" />
-            </div>
-            <div className="absolute bottom-0 left-0 right-0 p-4">
-              <span className="inline-block rounded-full bg-melon/90 px-2.5 py-0.5 text-[10px] font-semibold text-pine">
-                {img.category}
-              </span>
-              <h3 className="mt-1.5 font-serif text-lg font-semibold text-linen leading-tight">
-                {img.title}
-              </h3>
-            </div>
-          </button>
-        ))}
-      </div>
+      {/* Masonry Grid — No filenames or titles displayed */}
+      {filtered.length === 0 ? (
+        <div className="rounded-2xl border border-pine-border bg-pine-light/60 p-10 text-center text-sm text-linen/60">
+          Seçilen filtrede medya bulunamadı.
+        </div>
+      ) : (
+        <div className="columns-1 gap-4 sm:columns-2 lg:columns-3 space-y-4">
+          {filtered.map((item, idx) => (
+            <button
+              key={item.src}
+              type="button"
+              onClick={() => setLightboxIdx(idx)}
+              aria-label={
+                item.mediaType === "video"
+                  ? `${item.category} videosunu oynat`
+                  : `${item.category} fotoğrafını büyüt`
+              }
+              className="group relative block w-full break-inside-avoid overflow-hidden rounded-2xl border border-pine-border bg-pine-light text-left shadow-lg focus:outline-none focus:ring-2 focus:ring-melon"
+            >
+              {item.mediaType === "video" ? (
+                <video
+                  src={`${item.src}#t=0.1`}
+                  muted
+                  playsInline
+                  preload="metadata"
+                  className="w-full h-auto min-h-[200px] bg-pine object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+              ) : (
+                <img
+                  src={item.src}
+                  alt={`${item.category} fotoğrafı`}
+                  loading="lazy"
+                  className="w-full h-auto object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+              )}
 
-      {/* Lightbox */}
+              <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-pine/70 via-transparent to-transparent opacity-80 transition-opacity group-hover:opacity-100" />
+
+              {item.mediaType === "video" && (
+                <div className="pointer-events-none absolute inset-0 flex items-center justify-center">
+                  <div className="flex h-14 w-14 items-center justify-center rounded-full border border-white/30 bg-pine/75 text-melon shadow-xl backdrop-blur-sm transition-transform duration-300 group-hover:scale-110 group-hover:bg-melon group-hover:text-pine">
+                    <Play className="h-6 w-6 fill-current ml-0.5" />
+                  </div>
+                </div>
+              )}
+
+              <div className="pointer-events-none absolute right-3 top-3 flex h-8 w-8 items-center justify-center rounded-full bg-pine/70 text-linen opacity-0 backdrop-blur-sm transition-opacity group-hover:opacity-100">
+                <Maximize2 className="h-3.5 w-3.5" />
+              </div>
+
+              <div className="pointer-events-none absolute bottom-3 left-3 flex items-center gap-1.5">
+                <span className="inline-block rounded-full bg-melon/90 px-2.5 py-0.5 text-[10px] font-semibold text-pine shadow-sm">
+                  {item.category}
+                </span>
+                {item.mediaType === "video" && (
+                  <span className="inline-flex items-center gap-1 rounded-full bg-pine/80 border border-white/20 px-2 py-0.5 text-[10px] font-semibold text-linen backdrop-blur-sm">
+                    <Film className="h-3 w-3 text-melon" />
+                    Video
+                  </span>
+                )}
+              </div>
+            </button>
+          ))}
+        </div>
+      )}
+
+      {/* Lightbox — Clean view without filenames or titles */}
       <AnimatePresence>
-        {activeImage && lightboxIdx !== null && (
+        {activeItem && lightboxIdx !== null && (
           <div className="fixed inset-0 z-50 flex items-center justify-center p-4">
             <motion.div
               initial={{ opacity: 0 }}
@@ -244,11 +332,23 @@ export function GalleryClient({ images }: GalleryClientProps) {
                   </button>
                 )}
 
-                <img
-                  src={activeImage.src}
-                  alt={activeImage.title}
-                  className="max-h-[72vh] w-auto rounded-2xl border border-pine-border object-contain shadow-2xl"
-                />
+                {activeItem.mediaType === "video" ? (
+                  <video
+                    key={activeItem.src}
+                    src={activeItem.src}
+                    controls
+                    autoPlay
+                    playsInline
+                    className="max-h-[76vh] max-w-full rounded-2xl border border-pine-border bg-black shadow-2xl"
+                  />
+                ) : (
+                  <img
+                    key={activeItem.src}
+                    src={activeItem.src}
+                    alt={`${activeItem.category} fotoğrafı`}
+                    className="max-h-[76vh] w-auto rounded-2xl border border-pine-border object-contain shadow-2xl"
+                  />
+                )}
 
                 {filtered.length > 1 && (
                   <button
@@ -264,14 +364,19 @@ export function GalleryClient({ images }: GalleryClientProps) {
                 )}
               </div>
 
-              <div className="text-center">
-                <p className="font-serif text-xl font-semibold text-linen">
-                  {activeImage.title}
-                </p>
-                <p className="mt-1 font-mono text-xs text-linen/60 tabular-nums">
-                  {activeImage.category} · {activeImage.filename} ·{" "}
+              <div className="flex flex-wrap items-center justify-center gap-2">
+                <span className="rounded-full bg-melon/90 px-3 py-0.5 text-xs font-semibold text-pine">
+                  {activeItem.category}
+                </span>
+                {activeItem.mediaType === "video" && (
+                  <span className="inline-flex items-center gap-1 rounded-full border border-white/20 bg-white/10 px-2.5 py-0.5 text-xs font-medium text-linen">
+                    <Film className="h-3 w-3 text-melon" />
+                    Video
+                  </span>
+                )}
+                <span className="font-mono text-xs text-linen/70 tabular-nums">
                   {lightboxIdx + 1} / {filtered.length}
-                </p>
+                </span>
               </div>
             </div>
           </div>

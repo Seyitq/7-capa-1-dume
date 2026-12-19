@@ -2,7 +2,8 @@ import fs from "fs";
 import path from "path";
 import type { GalleryImage } from "@/lib/types";
 
-const ALLOWED_EXT = new Set([".jpg", ".jpeg", ".png", ".webp", ".avif"]);
+const ALLOWED_IMAGE_EXT = new Set([".jpg", ".jpeg", ".png", ".webp", ".avif"]);
+const VIDEO_EXT = new Set([".mp4", ".webm", ".mov"]);
 
 const TURKISH_WORD_MAP: Record<string, string> = {
   cumra: "Çumra",
@@ -110,25 +111,31 @@ function walkImages(
     }
 
     const ext = path.extname(entry.name).toLowerCase();
-    if (!ALLOWED_EXT.has(ext)) continue;
+    const isVideo = VIDEO_EXT.has(ext);
+    const isImage = ALLOWED_IMAGE_EXT.has(ext);
+    if (!isImage && !isVideo) continue;
 
     const relativePath = path
       .relative(rootDir, fullPath)
       .split(path.sep)
       .join("/");
     const parts = relativePath.split("/");
+    const encodedSrc = `/gallery/${parts
+      .map((p) => encodeURIComponent(p))
+      .join("/")}`;
     const categorySlug =
       parts.length > 1 ? parts[0].toLowerCase() : "genel";
     const category =
       CATEGORY_LABELS[categorySlug] ?? filenameToTitle(categorySlug);
 
     results.push({
-      src: `/gallery/${relativePath}`,
+      src: encodedSrc,
       filename: entry.name,
       title: filenameToTitle(entry.name),
       category,
       categorySlug,
       extension: ext.replace(".", "").toUpperCase(),
+      mediaType: isVideo ? "video" : "image",
     });
   }
 }
@@ -149,9 +156,9 @@ export function scanTeamPhotos(): Record<string, string> {
   for (const entry of entries) {
     if (!entry.isFile() || entry.name.startsWith(".")) continue;
     const ext = path.extname(entry.name).toLowerCase();
-    if (!ALLOWED_EXT.has(ext)) continue;
+    if (!ALLOWED_IMAGE_EXT.has(ext)) continue;
     const slug = path.parse(entry.name).name.toLowerCase();
-    map[slug] = `/team/${entry.name}`;
+    map[slug] = `/team/${encodeURIComponent(entry.name)}`;
   }
   return map;
 }

@@ -7,7 +7,7 @@ export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
   title: "Saha Galerisi | 7 Çapa 1 Dümen",
   description:
-    "Klasöre sürükle-bırak destekli, otomatik taranan Konya-Çumra saha araştırması fotoğraf galerisi.",
+    "Klasöre sürükle-bırak destekli, otomatik taranan Konya-Çumra saha araştırması fotoğraf ve video galerisi.",
 };
 
 export default function GaleriPage() {
@@ -21,7 +21,7 @@ export default function GaleriPage() {
             Otomatik Klasör Taraması · /public/gallery/
           </p>
           <h1 className="font-serif text-3xl font-semibold text-linen sm:text-5xl">
-            Saha Araştırması Fotoğraf Galerisi
+            Saha Araştırması Fotoğraf ve Video Galerisi
           </h1>
           <p className="max-w-3xl text-sm leading-relaxed text-linen/75 sm:text-base">
             <code className="rounded bg-pine-light px-1.5 py-0.5 font-mono text-xs text-melon">
@@ -31,8 +31,10 @@ export default function GaleriPage() {
             <span className="font-mono text-linen">anket/</span>,{" "}
             <span className="font-mono text-linen">ekip/</span> alt klasörlerine)
             eklediğiniz tüm{" "}
-            <span className="font-mono text-linen">.jpg, .jpeg, .png, .webp</span>{" "}
-            fotoğrafları otomatik olarak başlığa çevrilip listelenir.
+            <span className="font-mono text-linen">
+              .jpg, .jpeg, .png, .webp, .mp4, .webm
+            </span>{" "}
+            dosyaları kategorilerine göre otomatik olarak listelenir.
           </p>
         </header>
 
